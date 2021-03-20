@@ -1,4 +1,3 @@
-# Help
 This command lists all commands. Type `!kifo help <command>` to see help for a specific command.
 
 ## Usage
