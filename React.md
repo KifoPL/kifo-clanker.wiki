@@ -1,4 +1,4 @@
-This command tells the bot to react to all messages in the channel with specific reactions."!kifo react list" to list channels, where the command is active.
+This command tells the bot to react to all messages in the channel with specific reactions.
 ## Usage
 ### Syntax
 `!kifo react <on/off> <emote1> <optional_emote2> ... <optional_emoten>`
