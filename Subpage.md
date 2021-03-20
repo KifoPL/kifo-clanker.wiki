@@ -1,0 +1,1 @@
+I wonder if creating categories and overall tree structure is possible.
