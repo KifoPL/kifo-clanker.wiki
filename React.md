@@ -24,7 +24,7 @@ This command tells the bot to react to all messages in the channel with specific
 
 ***
 
-* If there are no parameters, the command will check, if auto reacts are enabled in current channel.
+* If there are no parameters, the command will check, if auto reacts are enabled in the current channel.
 
 ### Output
 For `!kifo react`:
@@ -41,7 +41,7 @@ For `!kifo react off`:
 > it's OFF!
 
 For `!kifo react list`:
-> List of channels, where command is active:
+> List of channels, where the command is active:
 
 > `list of #text-channels`
 * Currently every channel is listed in a separate message, making it a spammy, and slow command. Use it in #bot-spam channels only. I will fix it _someday_.
