@@ -2,10 +2,10 @@ Express your feelings to another discord user with this beautiful poem.
 
 ## Usage
 ### Syntax
-`!kifo cringe <optional_ping>`
+`!kifo cringe <optional_user>`
 
 ### Parameters
-`<optional_ping>` = ex. `@KifoPL#3358` (User tag), or `289119054130839552` (User ID)
+`<optional_user>` = ex. `@KifoPL#3358` (User tag), or `289119054130839552` (User ID)
 
 ### Output
     <Optional_ping>
