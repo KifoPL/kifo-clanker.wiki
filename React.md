@@ -15,7 +15,8 @@ This command tells the bot to react to all messages in the channel with specific
 `<emote1>` - If you are turning ON the auto reaction, you need to specify at least one emote to react with.
 > Examples: `❤️`, `:heart:`
 
-`<optional_emote2> ... <optional_emoten>` - Optional arguments, if you want bot to react with more than one emote per message _(don't set it up in spammy channels, please)_
+`<optional_emote2> ... <optional_emoten>` - Optional arguments, if you want bot to react with more than one emote per message.
+* If you try to set up more than 20 reactions, you will receive a `Too many reactions!` reply _(also don't set it up in spammy channels, please)_.
 
 ***
 
