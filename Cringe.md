@@ -1,4 +1,3 @@
-# Cringe
 Express your feelings to another discord user with this beautiful poem.
 
 ## Usage
